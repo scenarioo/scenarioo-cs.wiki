@@ -1,9 +1,6 @@
-# scenarioo-cs WIKI
+# Scenarioo API for C#
 
-scenarioo-cs is a subproject of https://github.com/scenarioo/scenarioo
+The Scenarioo API for C# lets you generate documentation that can be displayed in the Scenarioo web application.
 
-Scenarioo is documented in following WIKI for all subprojects:
-https://github.com/scenarioo/scenarioo/wiki
-
-More information for using Scenarioo-CS can be found here:
-https://github.com/scenarioo/scenarioo/wiki/scenarioo-cs
+* [How to use the C# Scenarioo API](How-to-use-the-C%23-Scenarioo-API)
+* [General Information about Scenarioo](https://github.com/scenarioo/scenarioo/wiki)
