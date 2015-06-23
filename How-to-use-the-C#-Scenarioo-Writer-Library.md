@@ -7,7 +7,7 @@ https://github.com/scenarioo/scenarioo-cs
 
 The C# library is quite similar to the Java library. It contains all needed functionality to write scenarioo documentations from UI tests. 
 
-You can simply download the library as a NuGet package https://www.nuget.org/packages/Scenarioo-cs/. NuGet enables you to install package via the Package Manager Console. Just type following command **`Install-Package Scenarioo-cs`** and the library will be installed and is ready for use.
+You can simply download the library as a NuGet package from https://www.nuget.org/packages/Scenarioo-cs/. NuGet enables you to install package via the Package Manager Console. Just type following command **`Install-Package Scenarioo-cs`** and the library will be installed and is ready for use.
 
 You can get Nuget Package Manager Console for Visual Studio 2013 from following site: http://visualstudiogallery.msdn.microsoft.com/4ec1526c-4a8c-4a84-b702-b21a8f5293ca
 
